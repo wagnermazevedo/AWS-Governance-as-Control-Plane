@@ -18,6 +18,7 @@
         "chatbot:*",
         "chime:*",
         "cloudfront:*",
+        "cloudshell:*",
         "config:*",
         "cur:*",
         "directconnect:*",

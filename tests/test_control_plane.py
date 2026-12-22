@@ -108,7 +108,7 @@ class PolicyFiles(unittest.TestCase):
     def test_region_guardrail_keeps_global_services(self):
         doc = load_policy("policies/scp-gov-region-guardrail.json")
         not_action = doc["Statement"][0]["NotAction"]
-        for needed in ("iam:*", "sts:*", "organizations:*", "cloudfront:*", "route53:*", "support:*"):
+        for needed in ("iam:*", "sts:*", "organizations:*", "cloudfront:*", "cloudshell:*", "route53:*", "support:*"):
             self.assertIn(needed, not_action)
 
 
